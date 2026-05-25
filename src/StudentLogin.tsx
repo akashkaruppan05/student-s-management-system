@@ -12,7 +12,7 @@ const StudentLogin = ({ setIsLoggedIn }: LoginProps) => {
     e.preventDefault();
 
     // Simple Login Validation
-    if (email === "akash@gmail.com" && password === "1234") {
+    if (email === "" && password === "1234") {
       alert("Login Successful");
       setIsLoggedIn(true);
     } else {
